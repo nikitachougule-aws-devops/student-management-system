@@ -1,11 +1,17 @@
+HEAD
 <!DOCTYPE html>
 <html>
 <head>
     <title>Student Management System</title>
 </head>
 <body>
-    <<h1>Login Page - Student Management System</h1>
+    <h1>Student Management System</h1>
 <h2>Login</h2>
 <input type="text" placeholder="Username">
 <input type="password" placeholder="Password">
 <button>Login</button>
+
+<h2>Dashboard</h2>
+<h1>Student Management System</h1>
+<button>View Students</button>
+feature-dashboard
